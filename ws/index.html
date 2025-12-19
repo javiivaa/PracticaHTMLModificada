@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Coche</title>
+</head>
+<body>
+    <h1>Crear un Coche</h1>
+    <form action="ws/createElement.php" method="POST">
+        <label>Color:</label>
+        <input type="text" name="color" required><br><br>
+
+        <label>Marca:</label>
+        <input type="text" name="marca" required><br><br>
+
+        <label>Modelo:</label>
+        <input type="text" name="modelo" required><br><br>
+
+        <label>Velocidad:</label>
+        <input type="number" name="velocidad" required><br><br>
+
+        <label>Caballaje:</label>
+        <input type="number" name="caballaje" required><br><br>
+
+        <label>Plazas:</label>
+        <input type="number" name="plazas" required><br><br>
+
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>
